@@ -40,8 +40,8 @@ The objective is to identify revenue trends, top-performing customers, market co
 
 ## Project Files
 
-- Customer Net Sales Performance Report (PDF)
-- Market Performance vs Target Report (PDF)
+- Customer Net Sales Performance Report (file:///C:/Users/DEVIKA%20M%20DASAN/Downloads/Customer%20net%20sales%20performance%20(1).pdf)
+- Market Performance vs Target Report (file:///C:/Users/DEVIKA%20M%20DASAN/Downloads/market_performance%20vs%20target%20(1).pdf)
 
 ## Conclusion
 
